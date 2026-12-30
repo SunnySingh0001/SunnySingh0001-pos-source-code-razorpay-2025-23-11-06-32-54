@@ -1,4 +1,4 @@
-# POS System with Razorpay Integration
+# POS System 
 
 A full-stack Point of Sale (POS) application for managing retail operations, users, stores, inventory, orders, payments, subscriptions, and analytics. The project contains a Spring Boot REST API backend and a React + Vite frontend.
 
